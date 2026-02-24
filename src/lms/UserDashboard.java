@@ -27,7 +27,7 @@ public class UserDashboard extends JFrame implements ActionListener {
         JPanel centerPanel = new JPanel();
         centerPanel.setBackground(new Color(245, 245, 245));
 
-        viewBooksBtn = new JButton("📚 View Available Books");
+        viewBooksBtn = new JButton(" View Available Books");
         viewBooksBtn.setFont(new Font("Segoe UI", Font.BOLD, 18));
         viewBooksBtn.setBackground(new Color(76, 175, 80));
         viewBooksBtn.setForeground(Color.WHITE);
@@ -40,7 +40,7 @@ public class UserDashboard extends JFrame implements ActionListener {
         add(centerPanel, BorderLayout.CENTER);
 
         // Logout
-        JButton logoutBtn = new JButton("🚪 Logout");
+        JButton logoutBtn = new JButton(" Logout");
         logoutBtn.setFont(new Font("Segoe UI", Font.BOLD, 16));
         logoutBtn.setBackground(Color.RED);
         logoutBtn.setForeground(Color.WHITE);

@@ -30,9 +30,9 @@ public class AdminDashboard extends JFrame implements ActionListener {
         add(centerPanel, BorderLayout.CENTER);
 
         // Buttons
-        bookManageBtn = createButton("📚 Manage Books");
-        utilityBtn = createButton("🛠️ Utilities");
-        userManageBtn = createButton("👥 User Management");
+        bookManageBtn = createButton(" Manage Books");
+        utilityBtn = createButton("Utilities");
+        userManageBtn = createButton("User Management");
 
         centerPanel.add(bookManageBtn);
         centerPanel.add(utilityBtn);
@@ -43,7 +43,7 @@ public class AdminDashboard extends JFrame implements ActionListener {
         userManageBtn.addActionListener(this);
 
         // Bottom Exit
-        JButton logoutBtn = new JButton("🚪 Logout");
+        JButton logoutBtn = new JButton(" Logout");
         logoutBtn.setFont(new Font("Segoe UI", Font.BOLD, 16));
         logoutBtn.setFocusPainted(false);
         logoutBtn.setBackground(Color.RED);

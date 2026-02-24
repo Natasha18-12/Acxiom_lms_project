@@ -32,7 +32,7 @@ public class Splash extends JFrame implements Runnable {
     
      public void run() {
          try {
-            Thread.sleep(1600);
+            Thread.sleep(3000);
             setVisible(false);
             
             // Next Frame
